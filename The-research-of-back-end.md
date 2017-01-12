@@ -1,3 +1,5 @@
+最后选择MySQL为数据库，Spring MVC作为Java开发框架。具体分析如下：
+
 阿里云数据库支持的四种主流数据库：MySQL 、SQL Server、PostgreSQL、PPAS
 
 MySQL：1、阿里巴巴、Facebook、Google等大型网络公司采用。MySQL能灵活的构建成熟的大规模数据库集群，阿里巴巴经过双11高并发、大数据量的考验，MySQL拥有优良的性能和吞吐量。2、2016数据库流行度排名第二。3、阿里巴巴、网易Java后端基本要求MySQL／Oracle数据库。
